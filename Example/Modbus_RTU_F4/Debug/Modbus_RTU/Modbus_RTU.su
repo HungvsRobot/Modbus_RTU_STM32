@@ -1,0 +1,7 @@
+../Modbus_RTU/Modbus_RTU.c:77:10:Calc_CRC_Bit	24	static
+../Modbus_RTU/Modbus_RTU.c:93:10:Modbus_CRC16	24	static
+../Modbus_RTU/Modbus_RTU.c:107:6:Modbus_Resspon_Write_Multiple_REG	24	static
+../Modbus_RTU/Modbus_RTU.c:125:6:Modbus_Resspon_Read_Holding_REG	24	static
+../Modbus_RTU/Modbus_RTU.c:149:6:Modbus_Detach_Frame	16	static
+../Modbus_RTU/Modbus_RTU.c:181:6:Modbus_Master_Send_Read_Holding_REG	24	static
+../Modbus_RTU/Modbus_RTU.c:189:6:Modbus_process_Frame	16	static
